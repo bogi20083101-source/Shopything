@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHOP.CO — Account</title>
+    <link rel="stylesheet" href="base.css">
+    <link rel="stylesheet" href="shop.css">
+</head>
+<body>
+
+    <!-- Хедер (из partials.js) -->
+    <div data-header></div>
+
+    <main class="account-page">
+        <div class="container">
+            <!-- В один из трёх блоков рендерится в зависимости от состояния:
+                 - гость и вкладка "Войти"  -> форма логина
+                 - гость и вкладка "Регистрация" -> форма регистрации
+                 - авторизован -> личный кабинет -->
+            <div id="accountRoot"></div>
+        </div>
+    </main>
+
+    <!-- Футер (из partials.js) -->
+    <div data-footer></div>
+
+    <script src="js/cart-store.js"></script>
+    <script src="js/partials.js"></script>
+    <script src="js/account.js"></script>
+</body>
+</html>

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHOP.CO — Catalog</title>
+    <link rel="stylesheet" href="base.css">
+    <link rel="stylesheet" href="shop.css">
+</head>
+<body>
+
+    <!-- Хедер вставляется из partials.js -->
+    <div data-header></div>
+
+    <main>
+        <!-- Хлебные крошки -->
+        <div class="container">
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+                <ol>
+                    <li><a href="index.html">Home</a></li>
+                    <li>Casual</li>
+                </ol>
+            </nav>
+        </div>
+
+        <!-- Каталог -->
+        <section class="catalog">
+            <div class="container">
+                <div class="catalog__inner">
+
+                    <!-- ===== САЙДБАР ФИЛЬТРОВ ===== -->
+                    <!-- На мобильных открывается по кнопке .filters-toggle -->
+                    <div class="filters-overlay" id="filtersOverlay"></div>
+                    <aside class="filters" id="filtersSidebar" aria-label="Filters">
+                        <!-- Группы фильтров рендерятся скриптом catalog.js, но можно и статично.
+                             Мы делаем их динамически из справочников, чтобы не дублировать разметку. -->
+                    </aside>
+
+                    <!-- ===== ОСНОВНАЯ ЧАСТЬ ===== -->
+                    <div class="catalog__main">
+                        <div class="catalog__topbar">
+                            <div style="display:flex; align-items:center; gap:12px; flex-wrap:wrap;">
+                                <button class="filters-toggle" id="filtersToggle" type="button">
+                                    <img src="image/Vector (2).png" alt="" width="16" height="16"> Filters
+                                </button>
+                                <h1 class="catalog__title">Casual<span class="catalog__count" id="catalogCount"></span></h1>
+                            </div>
+
+                            <!-- Сортировка (декоративная, но рабочая — меняет порядок) -->
+                            <div class="catalog__sort">
+                                <span style="color:var(--color-text-muted)">Sort by:</span>
+                                <select id="sortSelect">
+                                    <option value="featured">Featured</option>
+                                    <option value="price-asc">Price: Low to High</option>
+                                    <option value="price-desc">Price: High to Low</option>
+                                    <option value="rating">Top Rated</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <!-- Сетка товаров наполняется catalog.js -->
+                        <ul class="products-grid" id="productsGrid"></ul>
+
+                        <!-- Заглушка «ничего не найдено» -->
+                        <div class="catalog__empty" id="catalogEmpty" style="display:none">
+                            <h3>No products found</h3>
+                            <p>Try adjusting your filters.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Контейнер для модального окна товара (создаётся product-modal.js) -->
+    <div id="productModalRoot"></div>
+
+    <!-- Тост-уведомление «добавлено в корзину» -->
+    <div class="toast" id="toast"></div>
+
+    <!-- Футер вставляется из partials.js -->
+    <div data-footer></div>
+
+    <!-- ===== Скрипты ===== -->
+    <script src="js/products-data.js"></script>
+    <script src="js/cart-store.js"></script>
+    <script src="js/partials.js"></script>
+    <script src="js/price.js"></script>      <!-- система скидок преподавателя -->
+    <script src="js/product-modal.js"></script>
+    <script src="js/catalog.js"></script>
+</body>
+</html>

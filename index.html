@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHOP.CO — Find Clothes That Match Your Style</title>
+    <link rel="stylesheet" href="base.css">
+    <link rel="stylesheet" href="shop.css">
+</head>
+<body>
+
+    <!-- Top announcement banner -->
+    <div class="announcement-bar">
+        <div class="container">
+            <p class="announcement-bar__text">
+                Sign up and get 20% off to your first order.
+                <a href="account.html" class="announcement-bar__link">Sign Up Now</a>
+            </p>
+            <button class="announcement-bar__close" type="button" aria-label="Close announcement">
+                <img src="assets/icons/close.svg" alt="" width="16" height="16">
+            </button>
+        </div>
+    </div>
+
+    <!-- Header & Navigation -->
+    <header class="header">
+        <div class="container header__inner">
+            <a href="index.html" class="header__logo">SHOP.CO</a>
+
+            <nav class="header__nav" aria-label="Main navigation">
+                <ul class="header__nav-list">
+                    <li class="header__nav-item header__nav-item--dropdown">
+                        <a href="catalog.html" class="header__nav-link">
+                            Shop
+                            <img src="assets/icons/chevron-down.svg" alt="" width="16" height="16">
+                        </a>
+                    </li>
+                    <li class="header__nav-item">
+                        <a href="catalog.html" class="header__nav-link">On Sale</a>
+                    </li>
+                    <li class="header__nav-item">
+                        <a href="catalog.html" class="header__nav-link">New Arrivals</a>
+                    </li>
+                    <li class="header__nav-item">
+                        <a href="catalog.html" class="header__nav-link">Brands</a>
+                    </li>
+                </ul>
+            </nav>
+
+            <form class="header__search" role="search">
+                <img src="image/Vector (2).png" alt="" class="header__search-icon" width="20" height="20">
+                <input
+                    type="search"
+                    class="header__search-input"
+                    placeholder="Search for products..."
+                    aria-label="Search for products"
+                >
+            </form>
+
+            <div class="header__actions">
+                <a href="account.html" class="header__action" aria-label="User profile">
+                    <img src="image/Vector (1).png" alt="" width="24" height="24">
+                </a>
+                <a href="cart.html" class="header__action" aria-label="Shopping cart">
+                    <img src="image/Vector.png" alt="" width="24" height="24">
+                    <span class="cart-badge" data-cart-count>0</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container hero__inner">
+                <div class="hero__content">
+                    <h1 class="hero__title">FIND CLOTHES THAT MATCHES YOUR STYLE</h1>
+                    <p class="hero__description">
+                        Browse through our diverse range of meticulously crafted garments, designed
+                        to bring out your individuality and cater to your sense of style.
+                    </p>
+                    <a href="catalog.html" class="hero__cta btn btn--primary">Shop Now</a>
+
+                    <dl class="hero__stats">
+                        <div class="hero__stat">
+                            <dt class="hero__stat-value">200+</dt>
+                            <dd class="hero__stat-label">International Brands</dd>
+                        </div>
+                        <div class="hero__stat">
+                            <dt class="hero__stat-value">2,000+</dt>
+                            <dd class="hero__stat-label">High-Quality Products</dd>
+                        </div>
+                        <div class="hero__stat">
+                            <dt class="hero__stat-value">30,000+</dt>
+                            <dd class="hero__stat-label">Happy Customers</dd>
+                        </div>
+                    </dl>
+                </div>
+
+                <div class="hero__media">
+                    <img
+                        src="image/b26fea69ccfd8aa5825862cdb9604a4fb4930464.jpg"
+                        alt="Male and female models wearing trendy clothing"
+                        class="hero__image"
+                    >
+                    <img src="assets/images/star-decor-1.svg" alt="" class="hero__decor hero__decor--1" aria-hidden="true">
+                    <img src="assets/images/star-decor-2.svg" alt="" class="hero__decor hero__decor--2" aria-hidden="true">
+                </div>
+            </div>
+        </section>
+
+        <!-- Brand Logos Bar -->
+        <section class="brands" aria-label="Featured brands">
+            <div class="container brands__inner">
+                <ul class="brands__list">
+                    <li class="brands__item">
+                        <img src="image/Vector (3).png" alt="Versace" class="brands__logo">
+                    </li>
+                    <li class="brands__item">
+                        <img src="image/Vector (4).png" alt="Zara" class="brands__logo">
+                    </li>
+                    <li class="brands__item">
+                        <img src="image/Vector (5).png" alt="Gucci" class="brands__logo">
+                    </li>
+                    <li class="brands__item">
+                        <img src="image/Vector (6).png" alt="Prada" class="brands__logo">
+                    </li>
+                    <li class="brands__item">
+                        <img src="image/Vector (7).png" alt="Calvin Klein" class="brands__logo">
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- New Arrivals -->
+        <section class="products" aria-labelledby="new-arrivals-title">
+            <div class="container">
+                <h2 id="new-arrivals-title" class="products__title">NEW ARRIVALS</h2>
+
+                <ul class="products__grid">
+                    <li class="products__item">
+                        <article class="product-card">
+                            <a href="catalog.html" class="product-card__link">
+                                <div class="product-card__image-wrap">
+                                    <img src="image/homepage_2.png" alt="T-shirt with Tape Details" class="product-card__image">
+                                </div>
+                                <h3 class="product-card__title">T-shirt with Tape Details</h3>
+                                <div class="product-card__rating" aria-label="Rating 4.5 out of 5">
+                                    <img src="image/Star 1.png" alt="" class="product-card__stars" width="100" height="20">
+                                    <span class="product-card__rating-value">4.5/5</span>
+                                </div>
+                                <p class="product-card__price">$120</p>
+                            </a>
+                        </article>
+                    </li>
+                    <li class="products__item">
+                        <article class="product-card">
+                            <a href="catalog.html" class="product-card__link">
+                                <div class="product-card__image-wrap">
+                                    <img src="image/homepage_3.jpg" alt="Skinny Fit Jeans" class="product-card__image">
+                                </div>
+                                <h3 class="product-card__title">Skinny Fit Jeans</h3>
+                                <div class="product-card__rating" aria-label="Rating 3.5 out of 5">
+                                    <img src="image/Star 1.png" alt="" class="product-card__stars" width="100" height="20">
+                                    <span class="product-card__rating-value">3.5/5</span>
+                                </div>
+                                <p class="product-card__price">
+                                    <span class="product-card__price-current">$240</span>
+                                    <span class="product-card__price-original">$260</span>
+                                    <span class="product-card__discount">-20%</span>
+                                </p>
+                            </a>
+                        </article>
+                    </li>
+                    <li class="products__item">
+                        <article class="product-card">
+                            <a href="catalog.html" class="product-card__link">
+                                <div class="product-card__image-wrap">
+                                    <img src="image/homepage_4.jpg" alt="Checkered Shirt" class="product-card__image">
+                                </div>
+                                <h3 class="product-card__title">Checkered Shirt</h3>
+                                <div class="product-card__rating" aria-label="Rating 4.5 out of 5">
+                                    <img src="image/Star 1.png" alt="" class="product-card__stars" width="100" height="20">
+                                    <span class="product-card__rating-value">4.5/5</span>
+                                </div>
+                                <p class="product-card__price">$180</p>
+                            </a>
+                        </article>
+                    </li>
+                    <li class="products__item">
+                        <article class="product-card">
+                            <a href="catalog.html" class="product-card__link">
+                                <div class="product-card__image-wrap">
+                                    <img src="image/homepage_5.jpg" alt="Sleeve Striped T-shirt" class="product-card__image">
+                                </div>
+                                <h3 class="product-card__title">Sleeve Striped T-shirt</h3>
+                                <div class="product-card__rating" aria-label="Rating 4.5 out of 5">
+                                    <img src="image/Star 1.png" alt="" class="product-card__stars" width="100" height="20">
+                                    <span class="product-card__rating-value">4.5/5</span>
+                                </div>
+                                <p class="product-card__price">
+                                    <span class="product-card__price-current">$130</span>
+                                    <span class="product-card__price-original">$160</span>
+                                    <span class="product-card__discount">-30%</span>
+                                </p>
+                            </a>
+                        </article>
+                    </li>
+                </ul>
+
+                <div class="products__footer">
+                    <a href="catalog.html" class="btn btn--outline">View All</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Top Selling -->
+        <section class="products" aria-labelledby="top-selling-title">
+            <div class="container">
+                <h2 id="top-selling-title" class="products__title">TOP SELLING</h2>
+
+                <ul class="products__grid">
+                    <li class="products__item">
+                        <article class="product-card">
+                            <a href="catalog.html" class="product-card__link">
+                                <div class="product-card__image-wrap">
+                                    <img src="image/homepage_6.jpg" alt="Vertical Striped Shirt" class="product-card__image">
+                                </div>
+                                <h3 class="product-card__title">Vertical Striped Shirt</h3>
+                                <div class="product-card__rating" aria-label="Rating 5 out of 5">
+                                    <img src="image/Star 1.png" alt="" class="product-card__stars" width="100" height="20">
+                                    <span class="product-card__rating-value">5.0/5</span>
+                                </div>
+                                <p class="product-card__price">$212</p>
+                            </a>
+                        </article>
+                    </li>
+                    <li class="products__item">
+                        <article class="product-card">
+                            <a href="catalog.html" class="product-card__link">
+                                <div class="product-card__image-wrap">
+                                    <img src="image/homepage_7.jpg" alt="Courage Graphic T-shirt" class="product-card__image">
+                                </div>
+                                <h3 class="product-card__title">Courage Graphic T-shirt</h3>
+                                <div class="product-card__rating" aria-label="Rating 4 out of 5">
+                                    <img src="image/Star 1.png" alt="" class="product-card__stars" width="100" height="20">
+                                    <span class="product-card__rating-value">4.0/5</span>
+                                </div>
+                                <p class="product-card__price">$145</p>
+                            </a>
+                        </article>
+                    </li>
+                    <li class="products__item">
+                        <article class="product-card">
+                            <a href="catalog.html" class="product-card__link">
+                                <div class="product-card__image-wrap">
+                                    <img src="image/homepage_8.jpg" alt="Loose Fit Bermuda Shorts" class="product-card__image">
+                                </div>
+                                <h3 class="product-card__title">Loose Fit Bermuda Shorts</h3>
+                                <div class="product-card__rating" aria-label="Rating 3 out of 5">
+                                    <img src="image/Star 1.png" alt="" class="product-card__stars" width="100" height="20">
+                                    <span class="product-card__rating-value">3.0/5</span>
+                                </div>
+                                <p class="product-card__price">$80</p>
+                            </a>
+                        </article>
+                    </li>
+                    <li class="products__item">
+                        <article class="product-card">
+                            <a href="catalog.html" class="product-card__link">
+                                <div class="product-card__image-wrap">
+                                    <img src="image/homepage_9.jpg" alt="Faded Skinny Jeans" class="product-card__image">
+                                </div>
+                                <h3 class="product-card__title">Faded Skinny Jeans</h3>
+                                <div class="product-card__rating" aria-label="Rating 4.5 out of 5">
+                                    <img src="image/Star 1.png" alt="" class="product-card__stars" width="100" height="20">
+                                    <span class="product-card__rating-value">4.5/5</span>
+                                </div>
+                                <p class="product-card__price">$210</p>
+                            </a>
+                        </article>
+                    </li>
+                </ul>
+
+                <div class="products__footer">
+                    <a href="catalog.html" class="btn btn--outline">View All</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Browse by Dress Style -->
+        <section class="dress-styles" aria-labelledby="dress-styles-title">
+            <div class="container">
+                <div class="dress-styles__wrapper">
+                    <h2 id="dress-styles-title" class="dress-styles__title">BROWSE BY DRESS STYLE</h2>
+
+                    <ul class="dress-styles__grid">
+                        <li class="dress-styles__item dress-styles__item--casual">
+                            <a href="catalog.html" class="dress-style-card">
+                                <span class="dress-style-card__label">Casual</span>
+                                <img src="image/homepage_10.png" alt="" class="dress-style-card__image" aria-hidden="true">
+                            </a>
+                        </li>
+                        <li class="dress-styles__item dress-styles__item--formal">
+                            <a href="catalog.html" class="dress-style-card">
+                                <span class="dress-style-card__label">Formal</span>
+                                <img src="image/homepage_11.png" alt="" class="dress-style-card__image" aria-hidden="true">
+                            </a>
+                        </li>
+                        <li class="dress-styles__item dress-styles__item--party">
+                            <a href="catalog.html" class="dress-style-card">
+                                <span class="dress-style-card__label">Party</span>
+                                <img src="image/homepage_12.png" alt="" class="dress-style-card__image" aria-hidden="true">
+                            </a>
+                        </li>
+                        <li class="dress-styles__item dress-styles__item--gym">
+                            <a href="catalog.html" class="dress-style-card">
+                                <span class="dress-style-card__label">Gym</span>
+                                <img src="image/homepage_13.png" alt="" class="dress-style-card__image" aria-hidden="true">
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Our Happy Customers -->
+        <section class="testimonials" aria-labelledby="testimonials-title">
+            <div class="container">
+                <div class="testimonials__header">
+                    <h2 id="testimonials-title" class="testimonials__title">OUR HAPPY CUSTOMERS</h2>
+                    <div class="testimonials__nav">
+                        <button class="testimonials__nav-btn" type="button" aria-label="Previous testimonial">
+                            <img src="image/Vector (8).png" alt="" width="24" height="24">
+                        </button>
+                        <button class="testimonials__nav-btn" type="button" aria-label="Next testimonial">
+                            <img src="image/Vector (9).png" alt="" width="24" height="24">
+                        </button>
+                    </div>
+                </div>
+
+                <ul class="testimonials__list">
+                    <li class="testimonials__item">
+                        <blockquote class="testimonial-card">
+                            <div class="testimonial-card__rating" aria-label="5 out of 5 stars">
+                                <img src="image/Frame 10.png" alt="" width="100" height="20">
+                            </div>
+                            <footer class="testimonial-card__author">
+                                <cite class="testimonial-card__name">Sarah M.</cite>
+                                <img src="image/Vector (10).png" alt="Verified customer" class="testimonial-card__verified" width="20" height="20">
+                            </footer>
+                            <p class="testimonial-card__text">
+                                "I'm blown away by the quality and style of the clothes I received from SHOP.CO.
+                                From casual wear to elegant dresses, every piece I've bought has exceeded my expectations."
+                            </p>
+                        </blockquote>
+                    </li>
+                    <li class="testimonials__item">
+                        <blockquote class="testimonial-card">
+                            <div class="testimonial-card__rating" aria-label="5 out of 5 stars">
+                                <img src="image/Frame 10.png" alt="" width="100" height="20">
+                            </div>
+                            <footer class="testimonial-card__author">
+                                <cite class="testimonial-card__name">Alex K.</cite>
+                                <img src="image/Vector (10).png" alt="Verified customer" class="testimonial-card__verified" width="20" height="20">
+                            </footer>
+                            <p class="testimonial-card__text">
+                                "Finding clothes that align with my personal style used to be a challenge until I
+                                discovered SHOP.CO. The range of options they offer is truly remarkable."
+                            </p>
+                        </blockquote>
+                    </li>
+                    <li class="testimonials__item">
+                        <blockquote class="testimonial-card">
+                            <div class="testimonial-card__rating" aria-label="5 out of 5 stars">
+                                <img src="image/Frame 10.png" alt="" width="100" height="20">
+                            </div>
+                            <footer class="testimonial-card__author">
+                                <cite class="testimonial-card__name">James L.</cite>
+                                <img src="image/Vector (10).png" alt="Verified customer" class="testimonial-card__verified" width="20" height="20">
+                            </footer>
+                            <p class="testimonial-card__text">
+                                "As someone who's always on the lookout for unique fashion pieces, I'm thrilled to
+                                have stumbled upon SHOP.CO. The selection of clothes is not only diverse but also
+                                on-point with the latest trends."
+                            </p>
+                        </blockquote>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Newsletter Subscription -->
+        <section class="newsletter" aria-labelledby="newsletter-title">
+            <div class="container">
+                <div class="newsletter__inner">
+                    <h2 id="newsletter-title" class="newsletter__title">
+                        STAY UPTO DATE ABOUT OUR LATEST OFFERS
+                    </h2>
+                    <form class="newsletter__form" action="#" method="post">
+                        <div class="newsletter__field">
+                            <img src="image/Vector (11).png" alt="" class="newsletter__field-icon" width="20" height="20">
+                            <input
+                                type="email"
+                                class="newsletter__input"
+                                placeholder="Enter your email address"
+                                aria-label="Email address"
+                                required
+                            >
+                        </div>
+                        <button type="submit" class="newsletter__submit btn btn--light">
+                            Subscribe to Newsletter
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__top">
+                <div class="footer__brand">
+                    <a href="index.html" class="footer__logo">SHOP.CO</a>
+                    <p class="footer__description">
+                        We have clothes that suits your style and which you're proud to wear.
+                        From women to men.
+                    </p>
+                    <ul class="footer__social" aria-label="Social media links">
+                        <li class="footer__social-item">
+                            <a href="#" class="footer__social-link" aria-label="Twitter">
+                                <img src="image/Vector (14).png" alt="" width="20" height="20">
+                            </a>
+                        </li>
+                        <li class="footer__social-item">
+                            <a href="#" class="footer__social-link" aria-label="Facebook">
+                                <img src="image/Vector (12).png" alt="" width="20" height="20">
+                            </a>
+                        </li>
+                        <li class="footer__social-item">
+                            <a href="#" class="footer__social-link" aria-label="Instagram" style="background-color: black;">
+                                <img src="image/Vector (13).png" alt="" width="20" height="20">
+                            </a>
+                        </li>
+                        <li class="footer__social-item">
+                            <a href="#" class="footer__social-link" aria-label="GitHub">
+                                <img src="image/Group.png" alt="" width="20" height="20">
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <nav class="footer__nav" aria-label="Company links">
+                    <h3 class="footer__nav-title">COMPANY</h3>
+                    <ul class="footer__nav-list">
+                        <li><a href="#" class="footer__nav-link">About</a></li>
+                        <li><a href="#" class="footer__nav-link">Features</a></li>
+                        <li><a href="#" class="footer__nav-link">Works</a></li>
+                        <li><a href="#" class="footer__nav-link">Career</a></li>
+                    </ul>
+                </nav>
+
+                <nav class="footer__nav" aria-label="Help links">
+                    <h3 class="footer__nav-title">HELP</h3>
+                    <ul class="footer__nav-list">
+                        <li><a href="#" class="footer__nav-link">Customer Support</a></li>
+                        <li><a href="#" class="footer__nav-link">Delivery Details</a></li>
+                        <li><a href="#" class="footer__nav-link">Terms &amp; Conditions</a></li>
+                        <li><a href="#" class="footer__nav-link">Privacy Policy</a></li>
+                    </ul>
+                </nav>
+
+                <nav class="footer__nav" aria-label="FAQ links">
+                    <h3 class="footer__nav-title">FAQ</h3>
+                    <ul class="footer__nav-list">
+                        <li><a href="account.html" class="footer__nav-link">Account</a></li>
+                        <li><a href="#" class="footer__nav-link">Manage Deliveries</a></li>
+                        <li><a href="#" class="footer__nav-link">Orders</a></li>
+                        <li><a href="#" class="footer__nav-link">Payments</a></li>
+                    </ul>
+                </nav>
+
+                <nav class="footer__nav" aria-label="Resources links">
+                    <h3 class="footer__nav-title">RESOURCES</h3>
+                    <ul class="footer__nav-list">
+                        <li><a href="#" class="footer__nav-link">Free eBooks</a></li>
+                        <li><a href="#" class="footer__nav-link">Development Tutorial</a></li>
+                        <li><a href="#" class="footer__nav-link">How to - Blog</a></li>
+                        <li><a href="#" class="footer__nav-link">Youtube Playlist</a></li>
+                    </ul>
+                </nav>
+            </div>
+
+            <div class="footer__bottom">
+                <p class="footer__copyright">SHOP.CO &copy; 2000-2023, All Rights Reserved</p>
+                <ul class="footer__payments" aria-label="Accepted payment methods">
+                    <li class="footer__payment">
+                        <img src="image/G Pay.png" alt="Visa" width="46" height="30">
+                    </li>
+                    <li class="footer__payment">
+                        <img src="image/Visa.png" alt="Mastercard" width="46" height="30">
+                    </li>
+                    <li class="footer__payment">
+                        <img src="image/ Pay.png" alt="PayPal" width="46" height="30">
+                    </li>
+                    <li class="footer__payment">
+                        <img src="image/Mastercard.png" alt="Apple Pay" width="46" height="30">
+                    </li>
+                    <li class="footer__payment">
+                        <img src="image/Paypal.png" alt="Google Pay" width="46" height="30">
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+    <!-- Скрипты: cart-store нужен для бейджа количества в хедере,
+         price.js — система скидок преподавателя (на главной карточки статичные,
+         скрипт безопасно работает и без динамических карточек). -->
+    <script src="js/cart-store.js"></script>
+    <script src="js/price.js"></script>
+    <script>
+        // Кнопка закрытия баннера и форма подписки на главной
+        (function () {
+            var close = document.querySelector('.announcement-bar__close');
+            if (close) close.addEventListener('click', function () {
+                close.closest('.announcement-bar').style.display = 'none';
+            });
+            var form = document.querySelector('.newsletter__form');
+            if (form) form.addEventListener('submit', function (e) {
+                e.preventDefault();
+                alert('Thanks for subscribing!');
+                form.reset();
+            });
+        })();
+    </script>
+</body>
+</html>
